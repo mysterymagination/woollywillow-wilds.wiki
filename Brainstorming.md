@@ -4,7 +4,7 @@
 
 # Materials
 * My photos of neat woods and architecture serve as the setting for each scene.
-** Possibly I'll tweak them a bit and/or use them as seed images for AI art generators. 
+* Possibly I'll tweak them a bit and/or use them as seed images for AI art generators. 
 
 # Story
 ## Overview
