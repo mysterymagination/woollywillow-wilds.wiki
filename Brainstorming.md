@@ -3,8 +3,10 @@
 * Try a point and click adventure on for size.
 
 # Materials
-* My photos of neat woods and architecture serve as the setting for each scene.
-    * Possibly I'll tweak them a bit and/or use them as seed images for AI art generators. 
+* My photos of neat woods and architecture can serve as the setting or baseline for a setting in some cases.
+* Artist commissioned tilemaps and/or static backgrounds for scene settings?
+* OpenGameArt.org tilemaps and backgrounds if applicable.
+* OpenGameArt.org audio.
 
 # Game Mechanics
 * Hint section Shadowgate-style with multi level specificity from basic hint to direct answer.
