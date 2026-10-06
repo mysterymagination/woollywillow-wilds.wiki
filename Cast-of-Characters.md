@@ -13,10 +13,13 @@
    - When diplomancy fails and combat ensues, her critters have to jump in to protect her.
 * Shy
 * Calm
+* Bookish
+* Enthusiastic
 ## Appearance
 * Petite, 5' nothing.
-* Mousey
-* Windblown
+* More freckles than not.
+* Mousey.
+* Often windblown from fieldwork.
 * No makeup save a little eyeshadow and eyewings to draw attention away from the hypnotic grandeur of her actual eyes; she's not disinterested in cosmetics, just disinclined to spend the time. She's working on a Cuttlefishy body mod that would allow for at-will styling without all the fuss and products.
 * Big curvy glasses that magnify her enchanting eyes.
 * Shocking bushy mane of red curls plus glittering emerald eyes with gold flecks and lashes for days and days. Her hair turns heads so hard her admirers require physical therapy; the attention makes her uncomfortable, though she sometimes resents that said admirers' interest seems to wane when they spot her underneath her hair.
