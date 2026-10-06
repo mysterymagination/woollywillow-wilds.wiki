@@ -18,7 +18,6 @@
 ## Appearance
 * Petite, 5' nothing.
 * More freckles than not.
-* Mousey.
 * Often windblown from fieldwork.
 * No makeup save a little eyeshadow and eyewings to draw attention away from the hypnotic grandeur of her actual eyes; she's not disinterested in cosmetics, just disinclined to spend the time. She's working on a Cuttlefishy body mod that would allow for at-will styling without all the fuss and products.
 * Big curvy glasses that magnify her enchanting eyes.
