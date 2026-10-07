@@ -15,6 +15,8 @@
 * Calm
 * Bookish
 * Enthusiastic
+## Motivation
+* Study the wonders of Arima and cure cancer while keeping her crazed colleagues in line, or at least dodging the shrapnel they throw out.
 ## Appearance
 * Petite, 5' nothing.
 * More freckles than not.
@@ -27,3 +29,21 @@
 * Please not Maya and/or Violet and/or an energetic version of me AGAIN.
 * Ideally not a bundle of anxiety. 
 * The Cutie of the Cutethulhu, but let's try to work in some variation to the baseline curious + silly + eldritch friendliness formula!
+
+# Hayleigh Humblehoney
+## Details
+* Profession: Scientist
+* Field: Virology
+* Focus: Antiretroviral Treatments / Gene Therapy
+* Role: Maddie's best friend on Arima and the main antagonist. Manticorp wishes to realize the myth of Echidna and Typhon for military power, but Hayleigh wants to _be_ Echidna in that equation. She cares nothing for power or profit, wishing instead to transform the world.
+## Personality & Mannerisms
+* Sociopath.
+* Acts sweet and supportive on the surface, but it's calculated.
+* Blunted affect with occasional bursts of mania.
+## Motivation
+* Wants to make the world more "interesting" so that its surprises will stimulate her into the levels of excitement she feels during a manic episode all the time.
+## Appearance
+* Tall and willowy elegance.
+* Impossibly long legs.
+* Raven dark hair sweeping down to her thighs.
+* Cold eyes ever-shining with a mocking demon light.
