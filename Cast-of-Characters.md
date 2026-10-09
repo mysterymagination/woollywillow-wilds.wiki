@@ -40,8 +40,12 @@
 * Sociopath.
 * Acts sweet and supportive on the surface, but it's calculated.
 * Blunted affect with occasional bursts of mania.
+   * Growing up, her best friend was a resonant voice that came from somewhere above her bedroom; the Attic Whisperer. Sometimes it was a man's voice, sometimes a woman's or a child's or her own, but she could tell it was always the same entity. The voice vanished with medication and even once she grew to adulthood and was able to cast off her treatments, it has never yet returned. One of her favorite hobbies is experimenting with recreational drugs in an attempt to reverse whatever changed in her brain.
+* Egocentric and narcissistic.
+* Delusions of grandeur, especially when manic. When not manic, she actively chases the same feelings.
 ## Motivation
 * Wants to make the world more "interesting" so that its surprises will stimulate her into the levels of excitement she feels during a manic episode all the time.
+* Find her Attic Whisperer again; Maddie's voice is tantalizingly close, leading to Hayleigh's infatuation with her.
 ## Appearance
 * Tall and willowy elegance.
 * Impossibly long legs.
