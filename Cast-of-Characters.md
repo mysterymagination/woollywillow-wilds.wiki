@@ -69,3 +69,26 @@
 * Amorphous, though when generating a whirlpool the abundance of teeth and flashing bioluminescence creates 'an undersea storm of fanged lightning, like the devouring maw of some great apocalyptic worm'.
    * Each strand of her hair resembles a chain of eerie translucent alienness from the depths, with her species' beautiful shimmering curtain of tentacles featuring barbed hook-teeth in addition to highly venomous nematocysts.
    * Presumably she could take on most any morphology she wished by layering the strands of herself and shaping her light just so.
+
+# Nicolai Casterov
+## Details
+* Profession: Scientist
+* Field: Cybernetics
+* Focus: Military Augmentation
+* Role: Maddie's most vocal detractor and open antagonist.
+## Personality & Mannerisms
+* Deeply insecure, he defends himself by lashing out at others; he attempts to find fault and point it out as a sort of perverse icebreaker with new peers in order to feel superior.
+* Shouts everything
+* Oscillates between smugness and rage in public, and defaults to morbid depression in private.
+* Secretly admires Maddie and is infatuated with her, but expresses this by focusing extra dismissive vitriol and bullying her way.
+* Loathes ethics and anything else that could slow down scientific progress, which causes constant clashes with Maddie.
+## Motivations
+* Power
+* Discovery at any/all costs
+* In-situ human evolution
+## Appearance
+* ash-pale and mildly ill
+* Skeletal
+* Beady-eyes
+* Balding, remaining hair the color of sun-bleached straw.
+* Very tall, 2+ meters, and enjoys imagining that his height hides his baldness from all the 'debris' viewing him from a lower vantage.
