@@ -91,4 +91,4 @@
 * Skeletal
 * Beady-eyes
 * Balding, remaining hair the color of sun-bleached straw.
-* Very tall, 2+ meters, and enjoys imagining that his height hides his baldness from all the 'debris' viewing him from a lower vantage.
+* Very tall, 2+ meters, and enjoys imagining that his height hides his baldness from all the 'debris' viewing him from a lower vantage. It does not.
