@@ -126,9 +126,9 @@
 * Gets tongue-tied and adorably flustered around Maddie.
 ## Motivations
 * Keeping the atoll humming along efficiently, especially re: comms connecting the islands to each other and back to the mainland.
-* Helping Ruby develop an interface for translating to and from whalesong. He was falling for her, but found out the hard way that neither he nor any man is her sort of fish. Now they are working together and both in love with Maddie and trying not to talk about that.
+* Helping Ruby develop an interface for translating to and from whalesong. He was falling for her, but found out the hard way that neither he nor any man is her kettle of fish. Now they are working together and both in love with Maddie and trying not to talk about that.
 * Dating Maddie.
 ## Appearance
 * Tall and burly.
 * Lion mane of wild gold hair.
-* Big ol' bulge in his wetsuit, especially when diving beside Ruby and especially especially whenever Maddie moves and lends animation to her hair.
+* Big ol' bulge in his wetsuit, especially when diving beside Ruby and especially especially whenever Maddie moves and lends animation to her hair. Or when Maddie is present in any way. Or he thinks of her.
