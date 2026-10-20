@@ -108,10 +108,11 @@
 * Whales, specifically talking to them.
 * Keeping everyone safe and happy.
 * Dating Maddie.
+* Not being called whale-whiskered or walrus-whiskered or otherwise having it implied that she is herself whiskered despite her name. Her parents did not consider girls when choosing to hyphenate; well actually, her dad did but he thought it was funny.
 ## Appearance
-* On the short side and curvy; she often jokes that it would be difficult to design a less hydrodynamic body plan.
+* Average height, slim and curvy; she often jokes that it would be difficult to design a less hydrodynamic body plan.
 * Inconveniently busty.
-* Waist-length bushy chestnut curls that cannot be straightened except when drenched.
+* Waist-length bushy chestnut curls that refuse to be straightened by anything short of a drenching deluge.
 
 # Grant Gibbonfish
 ## Details
@@ -121,7 +122,7 @@
 * Role: Maddie's confidante in setting up an automated surveillance and logging system. He's not a scientist, but he is concerned about the lack of ethics on display from some of his colleagues; as such, he's eager to help Maddie track and report everything. Also, he's in love with her. 
 ## Personality & Mannerisms
 * Jovial and talkative.
-* Love bad dad jokes.
+* Loves bad dad jokes.
 * Gets tongue-tied and adorably flustered around Maddie.
 ## Motivations
 * Keeping the atoll humming along efficiently, especially re: comms connecting the islands to each other and back to the mainland.
