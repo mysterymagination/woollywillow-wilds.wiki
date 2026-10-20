@@ -12,9 +12,9 @@
 * Gentle -- she is a staunch pacifist, even mid-combat
    - When diplomancy fails and combat ensues, her critters have to jump in to protect her.
 * Shy
-* Calm
 * Bookish
-* Enthusiastic
+* Excitable
+* Passionate
 ## Motivation
 * Study the wonders of Arima and cure cancer while keeping her crazed colleagues in line, or at least dodging the shrapnel they throw out.
 ## Appearance
