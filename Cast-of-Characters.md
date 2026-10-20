@@ -46,6 +46,7 @@
 ## Motivation
 * Wants to make the world more "interesting" so that its surprises will stimulate her into the levels of excitement she feels during a manic episode all the time.
 * Find her Attic Whisperer again; Maddie's voice is tantalizingly close, leading to Hayleigh's infatuation with her.
+* TODO: this section especially needs expansion. Why does she want to be mother of monsters specifically? Making life more interesting is too broad.
 ## Appearance
 * Tall and willowy elegance.
 * Impossibly long legs.
@@ -70,7 +71,7 @@
    * Each strand of her hair resembles a chain of eerie translucent alienness from the depths, with her species' beautiful shimmering curtain of tentacles featuring barbed hook-teeth in addition to highly venomous nematocysts.
    * Presumably she could take on most any morphology she wished by layering the strands of herself and shaping her light just so.
 
-# Nicolai Casterov
+# Roger Rivenfold
 ## Details
 * Profession: Scientist
 * Field: Cybernetics
@@ -92,3 +93,41 @@
 * Beady-eyes
 * Balding, remaining hair the color of sun-bleached straw.
 * Very tall, 2+ meters, and enjoys imagining that his height hides his baldness from all the 'debris' viewing him from a lower vantage. It does not.
+
+# Ruby Ribbon-Whiskered
+## Details
+* Profession: Scientist
+* Field: Marine Biology
+* Focus: Cetacean Citation
+* Role: Friend and big sister to all, and bright light of the atoll. Just a bit head over heels in love with Maddie. Helps keep the peace between feuding egos when she's present, but is often absent wandering beneath the waves on a dive. Ruby makes first contact with Charybdis and opens up the can of siphonophores that paves the way for the Awakening.
+## Personality & Mannerisms
+* Calm in all situations, and uncannily able to calm others with her mere presence.
+* Kind and sweet, with bubbly enthusiasm.
+* Just a tad impulsive.
+## Motivations
+* Whales, specifically talking to them.
+* Keeping everyone safe and happy.
+* Dating Maddie.
+## Appearance
+* On the short side and curvy; she often jokes that it would be difficult to design a less hydrodynamic body plan.
+* Inconveniently busty.
+* Waist-length bushy chestnut curls that cannot be straightened except when drenched.
+
+# Grant Gibbonfish
+## Details
+* Profession: Engineer
+* Field: Electrical Engineering
+* Focus: IT on the high seas
+* Role: Maddie's confidante in setting up an automated surveillance and logging system. He's not a scientist, but he is concerned about the lack of ethics on display from some of his colleagues; as such, he's eager to help Maddie track and report everything. Also, he's in love with her. 
+## Personality & Mannerisms
+* Jovial and talkative.
+* Love bad dad jokes.
+* Gets tongue-tied and adorably flustered around Maddie.
+## Motivations
+* Keeping the atoll humming along efficiently, especially re: comms connecting the islands to each other and back to the mainland.
+* Helping Ruby develop an interface for translating to and from whalesong. He was falling for her, but found out the hard way that neither he nor any man is her sort of fish. Now they are working together and both in love with Maddie and trying not to talk about that.
+* Dating Maddie.
+## Appearance
+* Tall and burly.
+* Lion mane of wild gold hair.
+* Big ol' bulge in his wetsuit, especially when diving beside Ruby and especially especially whenever Maddie moves and lends animation to her hair.
