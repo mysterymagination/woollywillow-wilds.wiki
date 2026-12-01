@@ -19,11 +19,11 @@
 
 # Scylla
 ## Details
-* Neighbor and adoptive sister to Charybdis.
+* Neighbor and lover to Charybdis.
 ## Personality and Mannerisms
 ## Motivation
 ## Appearance
-* A gorgeous nude humanoid woman from the waist up and a nest of serpents and hook-tentacles interspersed with three giant snapping wolf heads from the waist down.
+* A gorgeous nude giant humanoid woman from the thighs up and a nest of serpents and hook-tentacles interspersed with three giant snapping wolf heads below. She has a spined serpentine dragon's neck and fire-breathing head for a tail.
 
 # Humongous Fungus
 ## Details
